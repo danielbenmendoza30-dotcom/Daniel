@@ -1,0 +1,214 @@
+<!--
+  Daniel Portfolio Website
+  Each section and line is commented for easy understanding.
+-->
+<!DOCTYPE html> <!-- Document type declaration -->
+<html lang="en"> <!-- Start of HTML document -->
+<head>
+    <meta charset="UTF-8"> <!-- Character encoding -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsive viewport -->
+    <title>Daniel Portfolio</title> <!-- Page title -->
+
+    <link rel="stylesheet" href="index.css"> <!-- Main CSS file -->
+
+    <!-- FONT AWESOME for icons -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body> <!-- Start of page body -->
+    <!-- HEADER & NAVIGATION BAR -->
+    <header class="main-header"> <!-- Sticky header -->
+        <div class="container nav-flex"> <!-- Flex container for nav -->
+            <div class="logo-area"> <!-- Logo area -->
+                <span class="logo-text">Daniel  <span class="logo-highlight">Portfolio</span></span>
+            </div>
+            <nav> <!-- Navigation links -->
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li> <!-- Home link -->
+                    <li><a href="#about">About</a></li> <!-- About link -->
+                    <li><a href="#education">Education</a></li> <!-- Education link -->
+                    <li><a href="#project">Project</a></li> <!-- Project link -->
+                    <li><a href="#contact">Contact</a></li> <!-- Contact link -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION (Home) -->
+    <section class="hero" id="home">
+        <div class="hero-text"> <!-- Main hero text -->
+            <h1>Daniel Mendoza</h1> <!-- Name -->
+            <h2>BSIT Student</h2> <!-- Title -->
+            <p>
+                A second year BSIT college student<br>
+                with a passion for creating beautiful<br>
+                and user friendly websites.
+            </p>
+            <div class="social-icons"> <!-- Social media icons -->
+                <a href="https://www.facebook.com/share/1LZiCUUaRE/" target="_blank">
+                    <img src="1-removebg-preview (1).png" alt="Facebook" class="icon-img">
+                </a>
+                <a href="https://www.instagram.com/denyenyeeeel/" target="_blank">
+                    <img src="2-removebg-preview (1).png" alt="Instagram" class="icon-img">
+                </a>
+                <a href="https://t.me/denyenyeel" target="_blank">
+                    <img src="3-removebg-preview (1).png" alt="Telegram" class="icon-img">
+                </a>
+            </div>
+        </div>
+        <div class="hero-image"> <!-- Profile image -->
+            <div class="profile-frame">
+                <img src="suite_image.png" alt="Profile">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about-section" id="about">
+        <div class="about-text"> <!-- About text -->
+            <h1>About Me</h1>
+            <p>
+                Hello, I'm Daniel Ben B. Mendoza, a 20-year-old from Lapad Laguindingan, Misamis Oriental.<br><br>
+                I dream of becoming a professional Web Designer. Before that dream comes true, I am specializing in crafting modern and responsive websites that provide a great user experience.<br><br>
+                I love transforming ideas into reality through design.
+            </p>
+            <div class="social-icons"> <!-- Social media icons -->
+                <a href="https://www.facebook.com/share/1LZiCUUaRE/" target="_blank">
+                    <img src="1-removebg-preview (1).png" alt="Facebook" class="icon-img">
+                </a>
+                <a href="https://www.instagram.com/denyenyeeeel/" target="_blank">
+                    <img src="2-removebg-preview (1).png" alt="Instagram" class="icon-img">
+                </a>
+                <a href="https://t.me/denyenyeel" target="_blank">
+                    <img src="3-removebg-preview (1).png" alt="Telegram" class="icon-img">
+                </a>
+            </div>
+        </div>
+        <div class="skills-box"> <!-- Skills list -->
+            <h2>Skills</h2>
+            <ul>
+                <li>Basic HTML and CSS</li>
+                <li>Basic graphic design</li>
+                <li>Basic photo editing</li>
+                <li>Good at communicating</li>
+                <li>Good at analyzing problems</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- EDUCATION SECTION -->
+    <section class="education-section" id="education">
+        <h1 class="title">Educational Background</h1> <!-- Section title -->
+        <div class="graduate-image"> <!-- Graduation image -->
+            <img src="grad_image.jpg" alt="Graduate">
+        </div>
+        <div class="education-container"> <!-- Education cards container -->
+            <div class="education-card"> <!-- College card -->
+                <div class="circle">
+                    <img src="College_Logo.jpg" alt="College">
+                </div>
+                <h2>2nd Yr College</h2>
+                <p>BSIT</p>
+                <p>Student Lang</p>
+            </div>
+            <div class="education-card"> <!-- High School card -->
+                <div class="circle">
+                    <img src="HS_Logo.jpg" alt="High School">
+                </div>
+                <h2>2019-2020</h2>
+                <p>Junior</p>
+                <p>With Honors</p>
+                <h2>2024-2025</h2>
+                <p>Senior</p>
+                <p>With High Honors</p>
+            </div>
+            <div class="education-card"> <!-- Elementary card -->
+                <div class="circle">
+                    <img src="Elem.jpg" alt="Elementary">
+                </div>
+                <h2>2015-2016</h2>
+                <p>Consisted Honor Student</p>
+                <p>Salutatorian</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS SECTION -->
+    <section class="projects-section" id="project">
+        <h1 class="project-title">Projects</h1> <!-- Section title -->
+        <div class="big-project-card"> <!-- Big card for all projects -->
+            <!-- Portfolio Website Project -->
+            <div class="project-card left project-with-img">
+                <div class="project-img-wrapper left-img">
+                    <img src="port.jpg" alt="Poster" class="project-img">
+                </div>
+                <div>
+                    <h2>Portfolio Website</h2>
+                    <p>Tech Stack: HTML and CSS</p>
+                </div>
+            </div>
+            <!-- AI Generated Music Project -->
+            <div class="project-card center project-with-img">
+                <div>
+                    <h2>AI Generated Music</h2>
+                    <p>
+                        Able to generated music using the<br>
+                        Suno website (genre, emotion)
+                    </p>
+                </div>
+                <div class="project-img-wrapper center-img">
+                    <img src="mus.jpg" alt="AI Music" class="project-img">
+                </div>
+            </div>
+            <!-- Digital Poster Project -->
+            <div class="project-card right project-with-img">
+                <div>
+                    <h2>Digital Poster</h2>
+                    <p>
+                        Making Digital Poster for different<br>
+                        purposes like school cyber crime.
+                    </p>
+                </div>
+                <div class="project-img-wrapper right-img">
+                    <img src="post.jpg" alt="Portfolio" class="project-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact-section" id="contact">
+        <div class="container contact-flex"> <!-- Contact container -->
+            <div class="contact-info contact-card"> <!-- Contact info card -->
+                <h1>Contact Me</h1>
+                <ul>
+                    <li><strong>Email:</strong> <a href="mailto:danielbenmendoza30@gmail.com">danielbenmendoza30@gmail.com</a></li>
+                    <li><strong>Location:</strong> Zone 1, Lapad Laguindingan Misamis Oriental </li>
+                     <li><strong>Phone:</strong> <a href="tel:+639706637864">+63 970 663 7864</a></li>
+                </ul>
+            </div>
+            <form class="contact-form" id="contactForm" action="#" method="post" autocomplete="off" onsubmit="event.preventDefault(); sendMail();">
+                <h2>Send a Message</h2>
+                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+                <button type="submit" onclick="sendMail()">Send</button>
+            </form>
+        </div>
+    </section>
+
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function(){
+            emailjs.init({
+                publicKey: "BpKutVMcH7x-IcFyN",
+            });
+        })();
+     </script>
+
+    <script src="script.js"></script> <!-- Main JS file -->
+
+</body>
+</html>
