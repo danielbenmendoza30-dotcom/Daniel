@@ -10,6 +10,7 @@ function sendMail() {
     emailjs.send("service_1i0kt1a", "template_457c4cg", parms)
         .then(function(response) {
             alert("Message Sent Successfully!");
+            //Clear message after message sent
             document.getElementById("contactForm").reset();
         })
         .catch(function(error) {
@@ -17,7 +18,7 @@ function sendMail() {
             console.error("EmailJS Error:", error);
         });
 }
-    
+
 
 
 // Smooth scroll for navigation links

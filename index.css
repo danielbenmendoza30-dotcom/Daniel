@@ -1,17 +1,5 @@
 
-@media (max-width: 900px) {
-    .big-project-card {
-        flex-direction: column;
-        padding: 20px 5vw;
-        gap: 18px;
-    }
-}
-@media (max-width: 900px) {
-    .big-project-card {
-        padding: 20px 5vw;
-        gap: 18px;
-    }
-}
+
 /* IMPORTS & RESET */
 @import url('https://fonts.googleapis.com/css2?family=Chewy&family=Poppins:wght@300;400;500;600;700&display=swap');
 
@@ -657,6 +645,20 @@ body { background: #1a0000; color: white; font-family: 'Poppins', sans-serif; }
     .contact-flex { flex-direction: column; }
     .contact-info { text-align: center; }
     .education-card { width: 100%; max-width: 280px; }
+
+}
+@media (max-width: 900px) {
+    .big-project-card {
+        flex-direction: column;
+        padding: 20px 5vw;
+        gap: 18px;
+    }
+}
+@media (max-width: 768px) {
+    .big-project-card {
+        padding: 20px 5vw;
+        gap: 18px;
+    }
 }
 @media (max-width: 480px) {
     .hero-text h1 { font-size: 2rem; }
